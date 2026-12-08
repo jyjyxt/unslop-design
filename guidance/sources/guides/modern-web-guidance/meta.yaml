@@ -1,0 +1,10 @@
+id: modern-web-guidance
+type: implementation-guide
+title: Modern Web Guidance
+source_url: https://github.com/GoogleChrome/modern-web-guidance
+verified_on: "2026-12-08"
+entries:
+  - id: responsive-design
+    title: Responsive design
+    revision: 583b65a74d801452949eee62242c1e432b804b1e
+    url: https://github.com/GoogleChrome/modern-web-guidance/blob/583b65a74d801452949eee62242c1e432b804b1e/skills/modern-web-guidance/guides/css/responsive-design.md

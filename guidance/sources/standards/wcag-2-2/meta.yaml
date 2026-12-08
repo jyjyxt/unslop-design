@@ -1,0 +1,10 @@
+id: wcag-2-2
+type: standard
+title: Web Content Accessibility Guidelines (WCAG) 2.2
+publisher: W3C
+version: "W3C Recommendation, 12 December 2024"
+verified_on: "2026-12-08"
+criteria:
+  - id: "1.4.10"
+    title: Reflow
+    url: https://www.w3.org/TR/2024/REC-WCAG22-20241212/#reflow

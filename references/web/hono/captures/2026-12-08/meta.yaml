@@ -1,0 +1,12 @@
+captured_on: "2026-12-08"
+source_url: https://hono.dev/
+appearance: light
+viewports:
+  desktop:
+    path: desktop.webp
+    width: 1440
+    height: 900
+  mobile:
+    path: mobile.webp
+    width: 390
+    height: 844

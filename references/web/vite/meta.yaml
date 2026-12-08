@@ -1,0 +1,9 @@
+id: vite
+medium: web
+title: Vite
+source_url: https://vite.dev/
+project_url: https://github.com/vitejs/vite
+visual_styles: [technical]
+layouts:
+  section: [split-hero]
+page_type: product-landing

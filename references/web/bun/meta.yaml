@@ -1,0 +1,9 @@
+id: bun
+medium: web
+title: Bun
+source_url: https://bun.com/
+project_url: https://github.com/oven-sh/bun
+visual_styles: [playful]
+layouts:
+  section: [split-hero]
+page_type: product-landing

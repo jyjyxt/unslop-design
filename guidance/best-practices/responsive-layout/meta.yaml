@@ -1,0 +1,8 @@
+id: responsive-layout
+medium: web
+related_layouts: [split-hero]
+sources:
+  - source_id: wcag-2-2
+    entry_id: "1.4.10"
+  - source_id: modern-web-guidance
+    entry_id: responsive-design

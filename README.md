@@ -1,15 +1,18 @@
 # Unslop Design
 
-A web design inspiration catalog organized by visual style, layout, and page type.
+English · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-Unslop Design 收集真实网页设计案例。找参考时，可以同时看页面是什么风格、内容怎么排、访客主要用它做什么。
+A collection of real web pages organized by **visual style**, **layout**, and **page type**.
 
-| 分类 | 看什么 | 示例 |
+[Visual styles](visual-styles/README.md) · [Layouts](layouts/README.md) · [Page types](page-types/README.md) · [References](references/README.md) · [Standards and guidance](guidance/README.md)
+
+## Compare one layout
+
+Three product pages use a [Split hero](layouts/web/section/split-hero/README.md) on desktop. Open each case to compare what it shows alongside the headline and how the page adapts on mobile.
+
+| [Vite](references/web/vite/README.md) | [Hono](references/web/hono/README.md) | [Bun](references/web/bun/README.md) |
 | --- | --- | --- |
-| **视觉风格** | 字体、色彩、图像和装饰形成的视觉特征 | 编辑式、极简、粗野主义 |
-| **布局** | 整页骨架和局部构图 | 单列、侧栏加主区、左右分栏首屏、Bento 网格 |
-| **页面类型** | 页面最主要的用途 | 产品首页、定价页、文档页、仪表盘 |
+| [![Vite desktop hero](references/web/vite/captures/2026-12-08/desktop.webp)](references/web/vite/README.md) | [![Hono desktop hero](references/web/hono/captures/2026-12-08/desktop.webp)](references/web/hono/README.md) | [![Bun desktop hero](references/web/bun/captures/2026-12-08/desktop.webp)](references/web/bun/README.md) |
+| [Technical](visual-styles/technical/README.md) | [Minimal](visual-styles/minimal/README.md) | [Playful](visual-styles/playful/README.md) |
 
-比如，你在做一个带有杂志感的产品首页，希望首屏左边放文案、右边放产品图，就可以按 **编辑式 × 左右分栏首屏 × 产品首页** 找同类参考。
-
-每条案例会记录原始网页链接、页面截图和截取日期。首批案例待收录。
+[Suggest a reference](CONTRIBUTING.md)

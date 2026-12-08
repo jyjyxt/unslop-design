@@ -1,0 +1,9 @@
+id: hono
+medium: web
+title: Hono
+source_url: https://hono.dev/
+project_url: https://github.com/honojs/website
+visual_styles: [minimal]
+layouts:
+  section: [split-hero]
+page_type: product-landing
