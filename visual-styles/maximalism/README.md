@@ -1,0 +1,5 @@
+# Maximalism
+
+[Home](../../README.md) | English · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+Repeated colors tie together dense layers of type, pattern and imagery.
