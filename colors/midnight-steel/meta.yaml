@@ -1,0 +1,10 @@
+id: midnight-steel
+status: active
+aliases: ["Midnight and Steel Blue", "午夜蓝与钢蓝", "ミッドナイトブルーとスチールブルー"]
+example:
+  background: "#0D1B2A"
+  text: "#E0E1DD"
+  action: "#778DA9"
+  on_action: "#0D1B2A"
+  decoration: "#415A77"
+palette: ["#0D1B2A", "#1B263B", "#415A77", "#778DA9", "#E0E1DD"]

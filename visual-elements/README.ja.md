@@ -179,7 +179,3 @@
 - 青海波
 - 麻の葉
 - 七宝つなぎ
-
----
-
-名称の参考資料 [Design Style · 观默](https://guanmo-ai.github.io/design-style/?lang=zh&type=style)

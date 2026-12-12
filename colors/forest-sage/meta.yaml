@@ -1,0 +1,10 @@
+id: forest-sage
+status: active
+aliases: ["Forest Green and Sage", "森林绿与鼠尾草绿", "フォレストグリーンとセージ"]
+example:
+  background: "#DAD7CD"
+  text: "#344E41"
+  action: "#3A5A40"
+  on_action: "#FFFFFF"
+  decoration: "#A3B18A"
+palette: ["#DAD7CD", "#A3B18A", "#588157", "#3A5A40", "#344E41"]

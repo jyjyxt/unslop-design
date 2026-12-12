@@ -369,7 +369,3 @@ Identify styles by their visible traits. Choose [colors](../colors/README.md) an
 - [Weirdcore](weirdcore/README.md) — Low-resolution images, abrupt captions and odd collages feel uncanny.
 - [Liminal Spaces](liminal-spaces/README.md) — Empty corridors and waiting areas suspend the sense of time.
 - [Webcore](webcore/README.md) — Old web icons, pop-ups and blinking text form nostalgic collages.
-
----
-
-Selected terms from [Design Style · 观默](https://guanmo-ai.github.io/design-style/?lang=zh&type=style)

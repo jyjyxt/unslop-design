@@ -1,0 +1,10 @@
+id: mint-watermelon
+status: active
+aliases: ["Mint and Watermelon", "薄荷绿与西瓜红", "ミントとスイカ色"]
+example:
+  background: "#073B4C"
+  text: "#FFD166"
+  action: "#06D6A0"
+  on_action: "#073B4C"
+  decoration: "#EF476F"
+palette: ["#EF476F", "#FFD166", "#06D6A0", "#118AB2", "#073B4C"]

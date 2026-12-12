@@ -1,0 +1,10 @@
+id: cream-crimson
+status: active
+aliases: ["Cream and Crimson", "奶油白与绯红", "クリーム色と深紅"]
+example:
+  background: "#FDF0D5"
+  text: "#003049"
+  action: "#C1121F"
+  on_action: "#FDF0D5"
+  decoration: "#669BBC"
+palette: ["#780000", "#C1121F", "#FDF0D5", "#003049", "#669BBC"]

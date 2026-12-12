@@ -1,0 +1,10 @@
+id: apricot-berry
+status: active
+aliases: ["Apricot and Berry", "杏色与莓红", "アプリコットとベリーレッド"]
+example:
+  background: "#F9DBBD"
+  text: "#450920"
+  action: "#A53860"
+  on_action: "#FFFFFF"
+  decoration: "#DA627D"
+palette: ["#F9DBBD", "#FFA5AB", "#DA627D", "#A53860", "#450920"]

@@ -1,0 +1,10 @@
+id: navy-amber
+status: active
+aliases: ["Navy and Amber", "藏蓝与金橙", "ネイビーとアンバー"]
+example:
+  background: "#14213D"
+  text: "#FFFFFF"
+  action: "#FCA311"
+  on_action: "#000000"
+  decoration: "#E5E5E5"
+palette: ["#000000", "#14213D", "#FCA311", "#E5E5E5", "#FFFFFF"]

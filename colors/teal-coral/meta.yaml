@@ -1,0 +1,10 @@
+id: teal-coral
+status: active
+aliases: ["Deep Teal and Coral", "深青与珊瑚橙", "深い青緑とコーラル"]
+example:
+  background: "#264653"
+  text: "#FFF7E3"
+  action: "#E9C46A"
+  on_action: "#264653"
+  decoration: "#E76F51"
+palette: ["#264653", "#2A9D8F", "#E9C46A", "#F4A261", "#E76F51"]

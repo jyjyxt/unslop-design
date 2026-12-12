@@ -369,7 +369,3 @@
 - [ウィアードコア](weirdcore/README.ja.md) — 粗い画像と唐突な短文、奇妙な合成で違和感を生む。
 - [リミナルスペース](liminal-spaces/README.ja.md) — 無人の廊下や待合室で時間の停止を感じさせる。
 - [ウェブコア](webcore/README.ja.md) — 昔のウェブアイコンやポップアップ、点滅文字を懐かしい絵にまとめる。
-
----
-
-名称の参考資料 [Design Style · 观默](https://guanmo-ai.github.io/design-style/?lang=zh&type=style)

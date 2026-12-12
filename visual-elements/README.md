@@ -179,7 +179,3 @@ Browse [color palettes](../colors/README.md) for reusable color sets. The techni
 - Seigaiha
 - Asanoha
 - Shippō
-
----
-
-Selected terms from [Design Style · 观默](https://guanmo-ai.github.io/design-style/?lang=zh&type=style)

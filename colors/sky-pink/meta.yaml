@@ -1,0 +1,10 @@
+id: sky-pink
+status: active
+aliases: ["Sky Blue and Pink", "天蓝与樱粉", "空色と桜色"]
+example:
+  background: "#BDE0FE"
+  text: "#352843"
+  action: "#624278"
+  on_action: "#FFC8DD"
+  decoration: "#FFAFCC"
+palette: ["#CDB4DB", "#FFC8DD", "#FFAFCC", "#BDE0FE", "#A2D2FF"]

@@ -179,7 +179,3 @@
 - 青海波
 - 麻叶纹
 - 七宝纹
-
----
-
-部分名称参考 [Design Style · 观默](https://guanmo-ai.github.io/design-style/?lang=zh&type=style)

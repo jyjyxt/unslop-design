@@ -369,7 +369,3 @@
 - [怪核](weirdcore/README.zh-CN.md) — 低清图像、突兀短句与不协调拼贴制造陌生感。
 - [阈限空间](liminal-spaces/README.zh-CN.md) — 空无一人的走廊、候车区和过渡空间营造停滞感。
 - [网核](webcore/README.zh-CN.md) — 将早期网页图标、弹窗与闪烁文字拼成怀旧画面。
-
----
-
-部分名称参考 [Design Style · 观默](https://guanmo-ai.github.io/design-style/?lang=zh&type=style)

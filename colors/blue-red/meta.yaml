@@ -1,0 +1,10 @@
+id: blue-red
+status: active
+aliases: ["Ocean Blue and Red", "海蓝与朱红", "オーシャンブルーと朱赤"]
+example:
+  background: "#F1FAEE"
+  text: "#1D3557"
+  action: "#457B9D"
+  on_action: "#FFFFFF"
+  decoration: "#E63946"
+palette: ["#E63946", "#F1FAEE", "#A8DADC", "#457B9D", "#1D3557"]
