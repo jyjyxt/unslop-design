@@ -1,0 +1,9 @@
+id: pastel
+status: active
+aliases: ["Pastel Colors", "粉彩色系", "パステルカラー"]
+example:
+  background: "#FFF7FC"
+  text: "#332542"
+  action: "#C3B5FD"
+  on_action: "#281744"
+  decoration: "#A3EBD9"

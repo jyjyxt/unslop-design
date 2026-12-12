@@ -1,0 +1,9 @@
+id: earth-tones
+status: active
+aliases: ["Earth Tones", "大地色系", "アースカラー"]
+example:
+  background: "#F7F1E5"
+  text: "#322B22"
+  action: "#475A34"
+  on_action: "#FFFFFF"
+  decoration: "#D1865B"

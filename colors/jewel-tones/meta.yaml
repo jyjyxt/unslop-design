@@ -1,0 +1,9 @@
+id: jewel-tones
+status: active
+aliases: ["Jewel Tones", "宝石色系", "ジュエルトーン"]
+example:
+  background: "#161329"
+  text: "#F7F2FF"
+  action: "#41D6AC"
+  on_action: "#102522"
+  decoration: "#B184EA"

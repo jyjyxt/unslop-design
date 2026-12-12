@@ -1,0 +1,9 @@
+id: dopamine
+status: active
+aliases: ["Dopamine Colors", "多巴胺配色", "ドーパミンカラー"]
+example:
+  background: "#FFF5C2"
+  text: "#291340"
+  action: "#FF6096"
+  on_action: "#240D33"
+  decoration: "#36D5F0"

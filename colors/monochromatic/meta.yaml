@@ -1,0 +1,9 @@
+id: monochromatic
+status: active
+aliases: ["Monochromatic", "单色系", "単色配色"]
+example:
+  background: "#EEF4FF"
+  text: "#102654"
+  action: "#204EAB"
+  on_action: "#FFFFFF"
+  decoration: "#9DBDFF"

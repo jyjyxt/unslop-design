@@ -2,7 +2,7 @@
 
 [Home](../README.md) | English · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-Browse by the visual traits that shape a composition. For materials, palettes and patterns, see [Visual elements and techniques](../visual-elements/README.md).
+Identify styles by their visible traits. Choose [colors](../colors/README.md) and [layouts](../layouts/README.md) independently. See [visual elements and techniques](../visual-elements/README.md) for materials, patterns and lighting.
 
 [Interface design](#style-1) · [Technical graphics](#style-2) · [Modernism and geometric abstraction](#style-3) · [Avant-garde and postmodernism](#style-4) · [Historical and decorative styles](#style-5) · [Typography and publishing](#style-6) · [Print and reproduction](#style-7) · [Drawing and illustration](#style-8) · [Painting movements](#style-9) · [East Asian traditions and revivals](#style-10) · [Comics and animation](#style-11) · [Street and music culture](#style-12) · [Retro and early web](#style-13) · [Science fiction and fantasy](#style-14) · [Digital and generative art](#style-15) · [3D and spatial illustration](#style-16) · [Paper and craft](#style-18) · [Photography and cinema](#style-20) · [Architecture and interiors](#style-21) · [Fashion and internet aesthetics](#style-22)
 

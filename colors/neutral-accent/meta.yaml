@@ -1,0 +1,9 @@
+id: neutral-accent
+status: active
+aliases: ["Neutral with One Accent", "中性色加单一强调色", "無彩色と差し色"]
+example:
+  background: "#FAFAF9"
+  text: "#202020"
+  action: "#C2410C"
+  on_action: "#FFFFFF"
+  decoration: "#FED7AA"

@@ -2,7 +2,7 @@
 
 [首页](../README.zh-CN.md) | [English](README.md) · 简体中文 · [日本語](README.ja.md)
 
-按页面可观察的视觉特征找参考。材质、配色、纹样等可搭配使用的手法另见[视觉元素与技法](../visual-elements/README.zh-CN.md)。
+按可观察的特征辨认风格。[配色](../colors/README.zh-CN.md)和[布局](../layouts/README.zh-CN.md)可以独立选择。材质、纹样与光效见[视觉元素与技法](../visual-elements/README.zh-CN.md)。
 
 [界面与产品](#style-1) · [技术与信息图形](#style-2) · [现代主义与几何抽象](#style-3) · [先锋与后现代](#style-4) · [古典与装饰艺术](#style-5) · [字体与出版](#style-6) · [印刷与复制](#style-7) · [手绘与插画](#style-8) · [绘画与艺术流派](#style-9) · [东亚传统与当代](#style-10) · [漫画与动画](#style-11) · [街头与音乐文化](#style-12) · [复古与早期互联网](#style-13) · [科幻与幻想](#style-14) · [数字与生成艺术](#style-15) · [三维与空间表现](#style-16) · [纸艺与手工](#style-18) · [摄影与电影](#style-20) · [建筑与室内](#style-21) · [时尚与网络美学](#style-22)
 

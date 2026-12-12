@@ -1,0 +1,9 @@
+id: neon
+status: active
+aliases: ["Neon Colors", "霓虹色系", "ネオンカラー"]
+example:
+  background: "#0B1020"
+  text: "#F0F4FF"
+  action: "#B4FF30"
+  on_action: "#102006"
+  decoration: "#FF45C4"

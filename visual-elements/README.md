@@ -134,15 +134,9 @@
 
 ## Color and light
 
-- Black and White
-- Monochromatic
-- Muted Palette / Morandi Colors
-- Pastel Colors
-- Earth Tones
-- Jewel Tones
-- Neon Colors
+Browse [color palettes](../colors/README.md) for reusable color sets. The techniques below cover color placement and lighting.
+
 - Color Blocking
-- Dopamine Colors
 - Mesh Gradient
 - Grainy Gradient
 - Aurora Gradient
