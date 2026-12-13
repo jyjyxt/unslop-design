@@ -1,10 +1,14 @@
 id: apricot-berry
+kind: palette
 status: active
 aliases: ["Apricot and Berry", "杏色与莓红", "アプリコットとベリーレッド"]
 example:
   background: "#F9DBBD"
+  surface: "#FDF0E2"
   text: "#450920"
+  text_muted: "#73374B"
   action: "#A53860"
   on_action: "#FFFFFF"
+  border: "#9C7564"
   decoration: "#DA627D"
-palette: ["#F9DBBD", "#FFA5AB", "#DA627D", "#A53860", "#450920"]
+source_palette: ["#F9DBBD", "#FFA5AB", "#DA627D", "#A53860", "#450920"]

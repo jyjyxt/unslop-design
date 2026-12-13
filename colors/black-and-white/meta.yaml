@@ -1,9 +1,13 @@
 id: black-and-white
+kind: scheme
 status: active
 aliases: ["Black and White", "黑白配色", "白黒"]
 example:
   background: "#FFFFFF"
+  surface: "#F4F4F4"
   text: "#121212"
+  text_muted: "#595959"
   action: "#161616"
   on_action: "#FFFFFF"
+  border: "#8C8C8C"
   decoration: "#D5D5D5"

@@ -1,10 +1,14 @@
 id: sky-pink
+kind: palette
 status: active
 aliases: ["Sky Blue and Pink", "天蓝与樱粉", "空色と桜色"]
 example:
   background: "#BDE0FE"
+  surface: "#E6F3FF"
   text: "#352843"
+  text_muted: "#554569"
   action: "#624278"
   on_action: "#FFC8DD"
+  border: "#617E9C"
   decoration: "#FFAFCC"
-palette: ["#CDB4DB", "#FFC8DD", "#FFAFCC", "#BDE0FE", "#A2D2FF"]
+source_palette: ["#CDB4DB", "#FFC8DD", "#FFAFCC", "#BDE0FE", "#A2D2FF"]

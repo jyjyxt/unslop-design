@@ -1,10 +1,14 @@
 id: midnight-steel
+kind: palette
 status: active
 aliases: ["Midnight and Steel Blue", "午夜蓝与钢蓝", "ミッドナイトブルーとスチールブルー"]
 example:
   background: "#0D1B2A"
+  surface: "#1B263B"
   text: "#E0E1DD"
+  text_muted: "#A3B1C2"
   action: "#778DA9"
   on_action: "#0D1B2A"
+  border: "#587394"
   decoration: "#415A77"
-palette: ["#0D1B2A", "#1B263B", "#415A77", "#778DA9", "#E0E1DD"]
+source_palette: ["#0D1B2A", "#1B263B", "#415A77", "#778DA9", "#E0E1DD"]

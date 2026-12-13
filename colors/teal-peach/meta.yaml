@@ -1,10 +1,14 @@
 id: teal-peach
+kind: palette
 status: active
 aliases: ["Teal and Peach", "青绿与蜜桃橙", "青緑とピーチ"]
 example:
   background: "#EDF6F9"
+  surface: "#FFFFFF"
   text: "#153F43"
+  text_muted: "#3F696E"
   action: "#006D77"
   on_action: "#EDF6F9"
+  border: "#639492"
   decoration: "#E29578"
-palette: ["#006D77", "#83C5BE", "#EDF6F9", "#FFDDD2", "#E29578"]
+source_palette: ["#006D77", "#83C5BE", "#EDF6F9", "#FFDDD2", "#E29578"]

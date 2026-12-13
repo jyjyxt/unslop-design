@@ -4,9 +4,13 @@
 
 A style can use many palettes, and a palette works across layouts. Adapt these sample values to your brand.
 
-From left to right, each strip shows background, body text, main button, button label and decoration. Select a name or swatch for hex values and text contrast.
+From left to right, each strip shows background, surface, body text, muted text, main button, button label, border and decoration. Select a name or swatch for hex values and contrast ratios.
 
-| Palette | Sample | Usage |
+Color schemes define reusable strategies without a fixed starting set. Five-color palettes keep their raw inspiration swatches in `source_palette` and map contrast-checked UI roles in `example`.
+
+## Color schemes
+
+| Scheme | Sample | Usage |
 | --- | --- | --- |
 | [Black and White](black-and-white/README.md) | [![Black and White](black-and-white/swatch.svg)](black-and-white/README.md) | Use lightness for hierarchy. Fill the main button with black and outline secondary buttons. |
 | [Neutral with One Accent](neutral-accent/README.md) | [![Neutral with One Accent](neutral-accent/swatch.svg)](neutral-accent/README.md) | Use neutrals for large areas and reserve the strongest color for the main action. |
@@ -17,6 +21,11 @@ From left to right, each strip shows background, body text, main button, button 
 | [Jewel Tones](jewel-tones/README.md) | [![Jewel Tones](jewel-tones/swatch.svg)](jewel-tones/README.md) | Set rich emerald and violet against a dark ground to distinguish emphasis from decoration. |
 | [Neon Colors](neon/README.md) | [![Neon Colors](neon/swatch.svg)](neon/README.md) | Place small areas of intense color on a dark base to mark actions. |
 | [Dopamine Colors](dopamine/README.md) | [![Dopamine Colors](dopamine/swatch.svg)](dopamine/README.md) | Alternate vivid hues while keeping a consistent dark text color. |
+
+## Five-color palettes
+
+| Palette | Sample | Usage |
+| --- | --- | --- |
 | [Ocean Blue and Red](blue-red/README.md) | [![Ocean Blue and Red](blue-red/swatch.svg)](blue-red/README.md) | Use navy for the itinerary and blue for the booking button. |
 | [Teal and Peach](teal-peach/README.md) | [![Teal and Peach](teal-peach/swatch.svg)](teal-peach/README.md) | Pair a cool off-white booking form with a teal confirmation button. |
 | [Sky Blue and Pink](sky-pink/README.md) | [![Sky Blue and Pink](sky-pink/swatch.svg)](sky-pink/README.md) | Set a plum sign-up button against a sky-blue event banner. |

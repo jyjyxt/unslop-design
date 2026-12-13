@@ -1,10 +1,14 @@
 id: cream-crimson
+kind: palette
 status: active
 aliases: ["Cream and Crimson", "奶油白与绯红", "クリーム色と深紅"]
 example:
   background: "#FDF0D5"
+  surface: "#FFF9EC"
   text: "#003049"
+  text_muted: "#3B5E73"
   action: "#C1121F"
   on_action: "#FDF0D5"
+  border: "#96876C"
   decoration: "#669BBC"
-palette: ["#780000", "#C1121F", "#FDF0D5", "#003049", "#669BBC"]
+source_palette: ["#780000", "#C1121F", "#FDF0D5", "#003049", "#669BBC"]

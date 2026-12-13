@@ -1,9 +1,13 @@
 id: muted
+kind: scheme
 status: active
 aliases: ["Muted Palette / Morandi Colors", "低饱和灰调（莫兰迪色）", "くすみカラー"]
 example:
   background: "#F2F0ED"
+  surface: "#FAF9F7"
   text: "#32383A"
+  text_muted: "#5C6366"
   action: "#455F5D"
   on_action: "#FFFFFF"
+  border: "#868A89"
   decoration: "#D8BDB6"

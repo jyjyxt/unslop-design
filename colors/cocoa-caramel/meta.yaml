@@ -1,10 +1,14 @@
 id: cocoa-caramel
+kind: palette
 status: active
 aliases: ["Cocoa and Caramel", "可可棕与焦糖色", "ココアブラウンとキャラメル"]
 example:
   background: "#FFE6A7"
+  surface: "#FFF5D6"
   text: "#432818"
+  text_muted: "#6E4932"
   action: "#99582A"
   on_action: "#FFFFFF"
+  border: "#9E7A45"
   decoration: "#BB9457"
-palette: ["#6F1D1B", "#BB9457", "#432818", "#99582A", "#FFE6A7"]
+source_palette: ["#6F1D1B", "#BB9457", "#432818", "#99582A", "#FFE6A7"]

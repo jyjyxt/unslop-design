@@ -6,25 +6,27 @@
 
 Pair an apricot recipe page with a berry-colored save button. Use rose for fruit illustrations. Keep ingredient quantities and cooking times in dark burgundy.
 
-## Example palette
+## Example UI roles
 
 ![Apricot and Berry](swatch.svg)
 
-| Background | Text | Button | Button label | Decoration |
-| --- | --- | --- | --- | --- |
-| `#F9DBBD` | `#450920` | `#A53860` | `#FFFFFF` | `#DA627D` |
+| Background | Surface | Text | Muted text | Button | Button label | Border | Decoration |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `#F9DBBD` | `#FDF0E2` | `#450920` | `#73374B` | `#A53860` | `#FFFFFF` | `#9C7564` | `#DA627D` |
 
-## Text contrast on solid fills
+## Contrast on solid fills
 
-- Text/background — 12.11∶1
-- Label/button — 6.30∶1
+- Text / background — 12.11∶1 (on surface — 14.27∶1)
+- Muted text / background — 6.69∶1 (on surface — 7.88∶1)
+- Label / button — 6.30∶1
+- Border / background — 3.09∶1 (on surface — 3.64∶1)
 
-Use the decorative color for ornament only. Recheck contrast after changing colors or adding images.
+Use `decoration` for ornament only. Recheck contrast after changing colors or adding images.
 
-## Five-color palette
+## Source palette
 
 ![Apricot and Berry](palette.svg)
 
 `#F9DBBD` · `#FFA5AB` · `#DA627D` · `#A53860` · `#450920`
 
-For better contrast, the web example adds `#FFFFFF` for the button label.
+`source_palette` keeps the original five inspiration colors; `example` maps contrast-checked UI roles. In `example`, `surface`, `text_muted`, `on_action` and `border` are added or adjusted outside `source_palette`. `#FFA5AB` is not assigned to a default UI role and remains optional for brand accents or illustrations.

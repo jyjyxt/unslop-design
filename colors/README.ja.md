@@ -4,7 +4,11 @@
 
 同じスタイルでも配色を変えられ、一つの配色を複数のレイアウトで使えます。色の値はブランドに合わせて調整できる一例です。
 
-色見本は左から背景、本文、主ボタン、ボタンの文字、装飾の順です。名前または色見本を開くと、色値と文字のコントラスト比を確認できます。
+色見本は左から背景、面、本文、補助文字、主ボタン、ボタンの文字、枠線、装飾の順です。名前または色見本を開くと、色値とコントラスト比を確認できます。
+
+配色の方針は固定の元色を持たない考え方です。五色の色見本は `meta.yaml` の `source_palette` に元の五色を残し、`example` に階層とコントラスト比を調整した UI 役割を示しています。
+
+## 配色の方針
 
 | 配色 | 色見本 | 色の使い方 |
 | --- | --- | --- |
@@ -17,6 +21,11 @@
 | [ジュエルトーン](jewel-tones/README.ja.md) | [![ジュエルトーン](jewel-tones/swatch.svg)](jewel-tones/README.ja.md) | 暗い地に鮮やかな緑と紫を置き、強調と装飾を分ける。 |
 | [ネオンカラー](neon/README.ja.md) | [![ネオンカラー](neon/swatch.svg)](neon/README.ja.md) | 暗い背景の一部に強い光を感じる色を置き、操作箇所を示す。 |
 | [ドーパミンカラー](dopamine/README.ja.md) | [![ドーパミンカラー](dopamine/swatch.svg)](dopamine/README.ja.md) | 鮮やかな色を交互に使い、文字は濃い色で統一する。 |
+
+## 五色の色見本
+
+| 配色 | 色見本 | 色の使い方 |
+| --- | --- | --- |
 | [オーシャンブルーと朱赤](blue-red/README.ja.md) | [![オーシャンブルーと朱赤](blue-red/swatch.svg)](blue-red/README.ja.md) | 旅程表の文字は紺、予約ボタンは海の青にする。 |
 | [青緑とピーチ](teal-peach/README.ja.md) | [![青緑とピーチ](teal-peach/swatch.svg)](teal-peach/README.ja.md) | 予約フォームは青みのある白を地色にし、確定ボタンに深い青緑を使う。 |
 | [空色と桜色](sky-pink/README.ja.md) | [![空色と桜色](sky-pink/swatch.svg)](sky-pink/README.ja.md) | イベントのバナーは空色にし、申し込みボタンに濃い紫を使う。 |

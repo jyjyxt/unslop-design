@@ -1,9 +1,13 @@
 id: neon
+kind: scheme
 status: active
 aliases: ["Neon Colors", "霓虹色系", "ネオンカラー"]
 example:
   background: "#0B1020"
+  surface: "#151D36"
   text: "#F0F4FF"
+  text_muted: "#A9B5D4"
   action: "#B4FF30"
   on_action: "#102006"
+  border: "#5B6B99"
   decoration: "#FF45C4"

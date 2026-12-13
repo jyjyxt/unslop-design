@@ -1,10 +1,14 @@
 id: navy-amber
+kind: palette
 status: active
 aliases: ["Navy and Amber", "藏蓝与金橙", "ネイビーとアンバー"]
 example:
   background: "#14213D"
+  surface: "#1F3057"
   text: "#FFFFFF"
+  text_muted: "#B8C4DB"
   action: "#FCA311"
   on_action: "#000000"
+  border: "#667CA8"
   decoration: "#E5E5E5"
-palette: ["#000000", "#14213D", "#FCA311", "#E5E5E5", "#FFFFFF"]
+source_palette: ["#000000", "#14213D", "#FCA311", "#E5E5E5", "#FFFFFF"]

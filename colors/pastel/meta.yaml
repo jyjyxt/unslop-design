@@ -1,9 +1,13 @@
 id: pastel
+kind: scheme
 status: active
 aliases: ["Pastel Colors", "粉彩色系", "パステルカラー"]
 example:
   background: "#FFF7FC"
+  surface: "#F7EDFA"
   text: "#332542"
+  text_muted: "#615073"
   action: "#C3B5FD"
   on_action: "#281744"
+  border: "#9281A6"
   decoration: "#A3EBD9"

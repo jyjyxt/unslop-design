@@ -6,23 +6,27 @@
 
 Put navy listings and a crimson ticket button on a cream program page. Use pale blue around the poster. In a long list of performances, fill only the booking button for the selected date.
 
-## Example palette
+## Example UI roles
 
 ![Cream and Crimson](swatch.svg)
 
-| Background | Text | Button | Button label | Decoration |
-| --- | --- | --- | --- | --- |
-| `#FDF0D5` | `#003049` | `#C1121F` | `#FDF0D5` | `#669BBC` |
+| Background | Surface | Text | Muted text | Button | Button label | Border | Decoration |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `#FDF0D5` | `#FFF9EC` | `#003049` | `#3B5E73` | `#C1121F` | `#FDF0D5` | `#96876C` | `#669BBC` |
 
-## Text contrast on solid fills
+## Contrast on solid fills
 
-- Text/background — 12.25∶1
-- Label/button — 5.51∶1
+- Text / background — 12.25∶1 (on surface — 13.18∶1)
+- Muted text / background — 6.13∶1 (on surface — 6.60∶1)
+- Label / button — 5.51∶1
+- Border / background — 3.11∶1 (on surface — 3.35∶1)
 
-Use the decorative color for ornament only. Recheck contrast after changing colors or adding images.
+Use `decoration` for ornament only. Recheck contrast after changing colors or adding images.
 
-## Five-color palette
+## Source palette
 
 ![Cream and Crimson](palette.svg)
 
 `#780000` · `#C1121F` · `#FDF0D5` · `#003049` · `#669BBC`
+
+`source_palette` keeps the original five inspiration colors; `example` maps contrast-checked UI roles. In `example`, `surface`, `text_muted` and `border` are added or adjusted outside `source_palette`. `#780000` is not assigned to a default UI role and remains optional for brand accents or illustrations.

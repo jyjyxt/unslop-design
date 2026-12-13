@@ -1,9 +1,13 @@
 id: earth-tones
+kind: scheme
 status: active
 aliases: ["Earth Tones", "大地色系", "アースカラー"]
 example:
   background: "#F7F1E5"
+  surface: "#FFFBF2"
   text: "#322B22"
+  text_muted: "#625849"
   action: "#475A34"
   on_action: "#FFFFFF"
+  border: "#948873"
   decoration: "#D1865B"

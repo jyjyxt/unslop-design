@@ -6,25 +6,27 @@
 
 Set a plum sign-up button against a sky-blue event banner. Use pink for confetti at the edges. These pastels are too light to pair with each other for small text.
 
-## Example palette
+## Example UI roles
 
 ![Sky Blue and Pink](swatch.svg)
 
-| Background | Text | Button | Button label | Decoration |
-| --- | --- | --- | --- | --- |
-| `#BDE0FE` | `#352843` | `#624278` | `#FFC8DD` | `#FFAFCC` |
+| Background | Surface | Text | Muted text | Button | Button label | Border | Decoration |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `#BDE0FE` | `#E6F3FF` | `#352843` | `#554569` | `#624278` | `#FFC8DD` | `#617E9C` | `#FFAFCC` |
 
-## Text contrast on solid fills
+## Contrast on solid fills
 
-- Text/background — 9.93∶1
-- Label/button — 5.66∶1
+- Text / background — 9.93∶1 (on surface — 12.13∶1)
+- Muted text / background — 6.25∶1 (on surface — 7.63∶1)
+- Label / button — 5.66∶1
+- Border / background — 3.07∶1 (on surface — 3.75∶1)
 
-Use the decorative color for ornament only. Recheck contrast after changing colors or adding images.
+Use `decoration` for ornament only. Recheck contrast after changing colors or adding images.
 
-## Five-color palette
+## Source palette
 
 ![Sky Blue and Pink](palette.svg)
 
 `#CDB4DB` · `#FFC8DD` · `#FFAFCC` · `#BDE0FE` · `#A2D2FF`
 
-For better contrast, the web example adds `#352843` for the body text and `#624278` for the button.
+`source_palette` keeps the original five inspiration colors; `example` maps contrast-checked UI roles. In `example`, `surface`, `text`, `text_muted`, `action` and `border` are added or adjusted outside `source_palette`. `#CDB4DB` and `#A2D2FF` are not assigned to default UI roles and remain optional for brand accents or illustrations.

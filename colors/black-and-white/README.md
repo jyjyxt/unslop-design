@@ -6,17 +6,19 @@
 
 Use lightness for hierarchy. Fill the main button with black and outline secondary buttons. Give selections a check mark so a gray fill is not the only cue.
 
-## Example palette
+## Example UI roles
 
 ![Black and White](swatch.svg)
 
-| Background | Text | Button | Button label | Decoration |
-| --- | --- | --- | --- | --- |
-| `#FFFFFF` | `#121212` | `#161616` | `#FFFFFF` | `#D5D5D5` |
+| Background | Surface | Text | Muted text | Button | Button label | Border | Decoration |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `#FFFFFF` | `#F4F4F4` | `#121212` | `#595959` | `#161616` | `#FFFFFF` | `#8C8C8C` | `#D5D5D5` |
 
-## Text contrast on solid fills
+## Contrast on solid fills
 
-- Text/background — 18.73∶1
-- Label/button — 18.10∶1
+- Text / background — 18.73∶1 (on surface — 17.03∶1)
+- Muted text / background — 7.00∶1 (on surface — 6.37∶1)
+- Label / button — 18.10∶1
+- Border / background — 3.36∶1 (on surface — 3.06∶1)
 
-Use the decorative color for ornament only. Recheck contrast after changing colors or adding images.
+Use `decoration` for ornament only. Recheck contrast after changing colors or adding images.

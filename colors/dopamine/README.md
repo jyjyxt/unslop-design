@@ -6,17 +6,19 @@
 
 Alternate vivid hues while keeping a consistent dark text color. Try pink for actions and cyan for illustration details. Keep each action color consistent across pages.
 
-## Example palette
+## Example UI roles
 
 ![Dopamine Colors](swatch.svg)
 
-| Background | Text | Button | Button label | Decoration |
-| --- | --- | --- | --- | --- |
-| `#FFF5C2` | `#291340` | `#FF6096` | `#240D33` | `#36D5F0` |
+| Background | Surface | Text | Muted text | Button | Button label | Border | Decoration |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `#FFF5C2` | `#FFFBE6` | `#291340` | `#5B4075` | `#FF6096` | `#240D33` | `#99855C` | `#36D5F0` |
 
-## Text contrast on solid fills
+## Contrast on solid fills
 
-- Text/background — 15.13∶1
-- Label/button — 6.24∶1
+- Text / background — 15.13∶1 (on surface — 16.01∶1)
+- Muted text / background — 7.84∶1 (on surface — 8.29∶1)
+- Label / button — 6.24∶1
+- Border / background — 3.26∶1 (on surface — 3.44∶1)
 
-Use the decorative color for ornament only. Recheck contrast after changing colors or adding images.
+Use `decoration` for ornament only. Recheck contrast after changing colors or adding images.

@@ -1,9 +1,13 @@
 id: monochromatic
+kind: scheme
 status: active
 aliases: ["Monochromatic", "单色系", "単色配色"]
 example:
   background: "#EEF4FF"
+  surface: "#FFFFFF"
   text: "#102654"
+  text_muted: "#425B8C"
   action: "#204EAB"
   on_action: "#FFFFFF"
+  border: "#6F8CC2"
   decoration: "#9DBDFF"

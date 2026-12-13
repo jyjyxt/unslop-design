@@ -1,9 +1,13 @@
 id: dopamine
+kind: scheme
 status: active
 aliases: ["Dopamine Colors", "多巴胺配色", "ドーパミンカラー"]
 example:
   background: "#FFF5C2"
+  surface: "#FFFBE6"
   text: "#291340"
+  text_muted: "#5B4075"
   action: "#FF6096"
   on_action: "#240D33"
+  border: "#99855C"
   decoration: "#36D5F0"

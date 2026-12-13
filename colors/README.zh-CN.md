@@ -4,7 +4,11 @@
 
 同一种风格可以换配色，同一组颜色也能用于不同布局。下列色板提供一组示例值，可按品牌调整。
 
-色块从左到右依次为背景、正文、主按钮、按钮文字、装饰。点开名称或色板可查看色值和文字对比度。
+色块从左到右依次为背景、表面、正文、次要文字、主按钮、按钮文字、边框、装饰。点开名称或色板可查看色值和对比度。
+
+配色思路不绑定固定原色；五色色板在 `meta.yaml` 中用 `source_palette` 保留灵感原色，用 `example` 提供校准过层级与对比度的可用界面角色。
+
+## 配色思路
 
 | 配色 | 示例色板 | 用色思路 |
 | --- | --- | --- |
@@ -17,6 +21,11 @@
 | [宝石色系](jewel-tones/README.zh-CN.md) | [![宝石色系](jewel-tones/swatch.svg)](jewel-tones/README.zh-CN.md) | 在深底上用浓郁的翠绿和紫色区分重点与陪衬。 |
 | [霓虹色系](neon/README.zh-CN.md) | [![霓虹色系](neon/swatch.svg)](neon/README.zh-CN.md) | 在深色基底上用小面积的高亮色标记操作。 |
 | [多巴胺配色](dopamine/README.zh-CN.md) | [![多巴胺配色](dopamine/swatch.svg)](dopamine/README.zh-CN.md) | 用多种鲜亮色形成节奏，给文字保留稳定的深色。 |
+
+## 五色色板
+
+| 色板 | 示例色板 | 用色思路 |
+| --- | --- | --- |
 | [海蓝与朱红](blue-red/README.zh-CN.md) | [![海蓝与朱红](blue-red/swatch.svg)](blue-red/README.zh-CN.md) | 行程表用藏蓝字，预订按钮用海蓝色。 |
 | [青绿与蜜桃橙](teal-peach/README.zh-CN.md) | [![青绿与蜜桃橙](teal-peach/swatch.svg)](teal-peach/README.zh-CN.md) | 预约表单用冷白底，确认按钮用深青绿。 |
 | [天蓝与樱粉](sky-pink/README.zh-CN.md) | [![天蓝与樱粉](sky-pink/swatch.svg)](sky-pink/README.zh-CN.md) | 活动横幅用天蓝底，报名按钮用深紫色。 |

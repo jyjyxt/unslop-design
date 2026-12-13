@@ -1,10 +1,14 @@
 id: teal-coral
+kind: palette
 status: active
 aliases: ["Deep Teal and Coral", "深青与珊瑚橙", "深い青緑とコーラル"]
 example:
   background: "#264653"
+  surface: "#315766"
   text: "#FFF7E3"
+  text_muted: "#C8D9D6"
   action: "#E9C46A"
   on_action: "#264653"
+  border: "#83A8B2"
   decoration: "#E76F51"
-palette: ["#264653", "#2A9D8F", "#E9C46A", "#F4A261", "#E76F51"]
+source_palette: ["#264653", "#2A9D8F", "#E9C46A", "#F4A261", "#E76F51"]

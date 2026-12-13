@@ -6,23 +6,27 @@
 
 Give a festival poster a mint ticket button and watermelon-pink accents. Set the date in yellow on the dark background. Keep pink graphics away from the button label.
 
-## Example palette
+## Example UI roles
 
 ![Mint and Watermelon](swatch.svg)
 
-| Background | Text | Button | Button label | Decoration |
-| --- | --- | --- | --- | --- |
-| `#073B4C` | `#FFD166` | `#06D6A0` | `#073B4C` | `#EF476F` |
+| Background | Surface | Text | Muted text | Button | Button label | Border | Decoration |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `#073B4C` | `#0E4E63` | `#FFD166` | `#9BC5CE` | `#06D6A0` | `#073B4C` | `#4EA5BF` | `#EF476F` |
 
-## Text contrast on solid fills
+## Contrast on solid fills
 
-- Text/background — 8.38∶1
-- Label/button — 6.40∶1
+- Text / background — 8.38∶1 (on surface — 6.36∶1)
+- Muted text / background — 6.48∶1 (on surface — 4.93∶1)
+- Label / button — 6.40∶1
+- Border / background — 4.29∶1 (on surface — 3.26∶1)
 
-Use the decorative color for ornament only. Recheck contrast after changing colors or adding images.
+Use `decoration` for ornament only. Recheck contrast after changing colors or adding images.
 
-## Five-color palette
+## Source palette
 
 ![Mint and Watermelon](palette.svg)
 
 `#EF476F` · `#FFD166` · `#06D6A0` · `#118AB2` · `#073B4C`
+
+`source_palette` keeps the original five inspiration colors; `example` maps contrast-checked UI roles. In `example`, `surface`, `text_muted` and `border` are added or adjusted outside `source_palette`. `#118AB2` is not assigned to a default UI role and remains optional for brand accents or illustrations.

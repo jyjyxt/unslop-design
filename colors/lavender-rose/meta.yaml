@@ -1,10 +1,14 @@
 id: lavender-rose
+kind: palette
 status: active
 aliases: ["Lavender Gray and Dusty Rose", "薰衣草灰与灰粉", "ラベンダーグレーとくすみピンク"]
 example:
   background: "#F2E9E4"
+  surface: "#FAF5F2"
   text: "#22223B"
+  text_muted: "#57556E"
   action: "#4A4E69"
   on_action: "#F2E9E4"
+  border: "#8A7E8A"
   decoration: "#C9ADA7"
-palette: ["#22223B", "#4A4E69", "#9A8C98", "#C9ADA7", "#F2E9E4"]
+source_palette: ["#22223B", "#4A4E69", "#9A8C98", "#C9ADA7", "#F2E9E4"]

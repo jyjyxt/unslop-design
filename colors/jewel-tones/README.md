@@ -6,17 +6,19 @@
 
 Set rich emerald and violet against a dark ground to distinguish emphasis from decoration. Use one hue for the main action and the other for ornament to keep the focus clear.
 
-## Example palette
+## Example UI roles
 
 ![Jewel Tones](swatch.svg)
 
-| Background | Text | Button | Button label | Decoration |
-| --- | --- | --- | --- | --- |
-| `#161329` | `#F7F2FF` | `#41D6AC` | `#102522` | `#B184EA` |
+| Background | Surface | Text | Muted text | Button | Button label | Border | Decoration |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `#161329` | `#231F3D` | `#F7F2FF` | `#C4B9DB` | `#41D6AC` | `#102522` | `#73689C` | `#B184EA` |
 
-## Text contrast on solid fills
+## Contrast on solid fills
 
-- Text/background — 16.48∶1
-- Label/button — 8.73∶1
+- Text / background — 16.48∶1 (on surface — 14.31∶1)
+- Muted text / background — 9.76∶1 (on surface — 8.47∶1)
+- Label / button — 8.73∶1
+- Border / background — 3.61∶1 (on surface — 3.14∶1)
 
-Use the decorative color for ornament only. Recheck contrast after changing colors or adding images.
+Use `decoration` for ornament only. Recheck contrast after changing colors or adding images.
